@@ -6,10 +6,10 @@
     <LangVersion>preview</LangVersion>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="FluentValidation" Version="12.1.1" />
-    <PackageVersion Include="RZ.Foundation" Version="8.4.0" />
-    <PackageVersion Include="MinVer" Version="7.0.0" />
+    <PackageVersion Include="FluentValidation" Version="12.2.0" />
+    <PackageVersion Include="RZ.Foundation" Version="8.5.0" />
+    <PackageVersion Include="MinVer" Version="8.0.0" />
     <!-- Test packages -->
-    <PackageVersion Include="TUnit" Version="1.63.0" />
+    <PackageVersion Include="TUnit" Version="1.92.1" />
   </ItemGroup>
 </Project>
